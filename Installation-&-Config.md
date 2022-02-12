@@ -25,7 +25,7 @@ A valid URL will look similar to one of the following:
 You can test if the endpoint is valid afterwards by visiting `<endpoint>/AniSync/apiUrlTest` (e.g. `https://myjellyfinserver.com/AniSync/apiUrlTest`) and you should see a confirmation message.
 
 ### Client ID and Client Secret
-This is the client ID and secret that is given to you after creating your MyAnimeList app. More information about how to create a MyAnimeList app can be found [here](#myanimelist).
+This is the client ID and secret that is given to you after creating your MyAnimeList app. More information about how to create a MyAnimeList app can be found [here](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Providers-Setup#myanimelist).
 Users will authenticate off of the app that belongs to the client ID and secret. These values should be kept safe and away from users.
 
 **!! Do note that AniSync stores the client ID and secret in plain text values on the server. Please make sure nothing apart from the Jellyfin server can access these details !!**
