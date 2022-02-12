@@ -61,13 +61,3 @@ If this value is un-ticked, the plugin will ignore the anime as you have already
 You can check libraries that the plugin will monitor and will only activate if you watch a movie/TV show from one of the ticket libraries. Useful if you have anime-only libraries.
 
 **We highly recommend either this setting or the `Only change shows in Plan To Watch` is utilized (the best case scenario would be to use both).** If neither are used, you will get erroneous data being added to your MyAnimeList account. The only scenario that neither setting is used is if you only have anime in your Jellyfin libraries, and don't mind if the plugin rarely updates an incorrect anime in MyAnimeList.
-
-# Providers Setup
-## MyAnimeList
-### Create App
-1. Create an app by going to into your [API settins in MyAnimeList](https://myanimelist.net/apiconfig)
-2. Enter an appropriate name. The app type should be `web`. Make sure you enter a full description, as MyAnimeList staff can check the app to make sure the API is being used correctly. Set `non-commerical` and `hobbyist`, unless you are using the plugin differently.
-3. The `App Redirect URL` should be in the following format: `<endpoint>/AniSync/authCallback` (e.g. `https://myjellyfinserver.com/AniSync/authCallback`). Your endpoint can be found by following the instructions while setting up your [API endpoint](#api-endpoint).
-4. Make sure that all of the information is correct. MyAnimeList staff may remove your app if you are found to not be complying by the TOS.
-## Retrieving the client ID and secret
-Access the newly created app, and copy the `Client ID` and `Client Secret`. 
