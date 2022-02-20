@@ -36,6 +36,8 @@ Each user has separate configuration for the plugin.
 ### Authorize
 Authorize the selected user against the app (identified by the client ID and secret).
 
+You should authenticate one user at a time. You must wait for the user to complete authentication before attempting to authenticate another user.
+
 A URL will be generated and appear below the button. The selected user would then open the URL (this will require the server admin to share the URL with each user that wants to be authenticated) and sign in to MyAnimeList and allow the app to read/update their MyAnimeList anime list.
 
 After the user allows the app, MyAnimeList will redirect to your Jellyfin server with an access token. This is then stored by the plugin, to authenticate API calls.
