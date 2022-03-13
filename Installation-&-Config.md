@@ -3,7 +3,7 @@ If you have not already installed Ani-Sync, please do so by following the instru
 
 # Setup
 ## TLDR of the below
-1. Create MyAnimeList app
+1. Create provider/service app
 2. Enter client ID and secret in plugin config
 3. Authorize each user
 4. Change each users settings (more info [here](#user-general-configuration))
@@ -25,7 +25,7 @@ A valid URL will look similar to one of the following:
 You can test if the endpoint is valid afterwards by visiting `<endpoint>/AniSync/apiUrlTest` (e.g. `https://myjellyfinserver.com/AniSync/apiUrlTest`) and you should see a confirmation message.
 
 ### Client ID and Client Secret
-This is the client ID and secret that is given to you after creating your MyAnimeList app. More information about how to create a MyAnimeList app can be found [here](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Providers-Setup#myanimelist).
+This is the client ID and secret that is given to you after creating your provider/service app. More information about how to create a provider/service apps can be found [here](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Providers-Setup).
 Users will authenticate off of the app that belongs to the client ID and secret. These values should be kept safe and away from users.
 
 **!! Do note that AniSync stores the client ID and secret in plain text values on the server. Please make sure nothing apart from the Jellyfin server can access these details !!**
@@ -38,14 +38,14 @@ Authorize the selected user against the app (identified by the client ID and sec
 
 You should authenticate one user at a time. You must wait for the user to complete authentication before attempting to authenticate another user.
 
-A URL will be generated and appear below the button. The selected user would then open the URL (this will require the server admin to share the URL with each user that wants to be authenticated) and sign in to MyAnimeList and allow the app to read/update their MyAnimeList anime list.
+A URL will be generated and appear below the button. The selected user would then open the URL (this will require the server admin to share the URL with each user that wants to be authenticated) and sign in to the provider/service and allow the app to read/update their anime list.
 
-After the user allows the app, MyAnimeList will redirect to your Jellyfin server with an access token. This is then stored by the plugin, to authenticate API calls.
+After the user allows the app, the provider/service will redirect to your Jellyfin server with an access token. This is then stored by the plugin, to authenticate API calls.
 
-**!! AniSync also stores the access tokens in plain text on the server. Please also make sure nothing apart from the Jellyfin server can access these details. Anyone with access to the tokens will have control over the authenticated users MyAnimeList account. !!**
+**!! AniSync also stores the access tokens in plain text on the server. Please also make sure nothing apart from the Jellyfin server can access these details. Anyone with access to the tokens will have control over the authenticated users provider/service account. !!**
 
 ### Test Authentication
-After the user has authenticated, you can test the authentication to make sure everything went well. You should be greeted with the authenticated users MyAnimeList username. If you are not, please try authenticating again.
+After the user has authenticated, you can test the authentication to make sure everything went well. You should be greeted with the authenticated users provider/service username. If you are not, please try authenticating again.
 
 ## User general configuration
 
@@ -55,11 +55,11 @@ Ticking this will mean that AniSync will only update anime that is the users pla
 If possible, this value should be ticked. It should prevent incorrect anime from being updated (the plugin searches for anime using the Jellyfin show/movie name, so we cannot guarantee the correct anime will be found by the API).
 
 ### Automatically set completed shows as rewatching?
-If this value is ticked, and the plugin detects the anime you have watched in Jellyfin has already been watched according the MyAnimeList, the anime will be marked as `Rewatching`. Once the anime is completed, the `Rewatch Count` value will be increased by 1.
+If this value is ticked, and the plugin detects the anime you have watched in Jellyfin has already been watched according to the provider/service, the anime will be marked as `Rewatching`. Once the anime is completed, the `Rewatch Count` value will be increased by 1.
 
 If this value is un-ticked, the plugin will ignore the anime as you have already watched it.
 
 ### Libraries to check
 You can check libraries that the plugin will monitor and will only activate if you watch a movie/TV show from one of the ticket libraries. Useful if you have anime-only libraries.
 
-**We highly recommend either this setting or the `Only change shows in Plan To Watch` is utilized (the best case scenario would be to use both).** If neither are used, you will get erroneous data being added to your MyAnimeList account. The only scenario that neither setting is used is if you only have anime in your Jellyfin libraries, and don't mind if the plugin rarely updates an incorrect anime in MyAnimeList.
+**We highly recommend either this setting or the `Only change shows in Plan To Watch` is utilized (the best case scenario would be to use both).** If neither are used, you will get erroneous data being added to your anime list. The only scenario that neither setting is used is if you only have anime in your Jellyfin libraries, and don't mind if the plugin rarely updates an incorrect anime on your list.
