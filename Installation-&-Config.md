@@ -15,14 +15,15 @@ If you and your users are connecting to the server over the local network (or vi
 
 If you and your users connect via the internet though, you will need to change this value. 
 
-You will need to supply the the IP address or DNS name of the server (this can be found in your address bar when connecting to the server). This value must start with either `http://` or `https://`, and must end with a port (e.g. `:8096`) or extension (e.g. `.com`, `.xyz`).
+You will need to supply the the IP address or DNS name of the server (this can be found in your address bar when connecting to the server). This value must start with either `http://` or `https://`, and the domain must end with a port (e.g. `:8096`) or extension (e.g. `.com`, `.xyz`). This finally needs to end with `/AniSync/authCallback`.
 
 A valid URL will look similar to one of the following:
-* `https://myjellyfinserver.com`
-* `http://myjellyfinserver:8096`
-* `https://12.234.345.45:8196`
+* `https://myjellyfinserver.com/AniSync/authCallback`
+* `http://myjellyfinserver:8096/AniSync/authCallback`
+* `https://12.234.345.45:8196/AniSync/authCallback`
+* `https://localhost:8096/AniSync/authCallback`
 
-You can test if the endpoint is valid afterwards by visiting `<endpoint>/AniSync/apiUrlTest` (e.g. `https://myjellyfinserver.com/AniSync/apiUrlTest`) and you should see a confirmation message.
+You can test if the endpoint is valid afterwards by visiting `<endpoint>/AniSync/authCallback` (e.g. `https://myjellyfinserver.com/AniSync/authCallback`) and you should see a 400 "The code field is required." error (because we aren't making a valid request, but we can at least confirm it is working!).
 
 ### Client ID and Client Secret
 This is the client ID and secret that is given to you after creating your provider/service app. More information about how to create a provider/service apps can be found [here](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Providers-Setup).
