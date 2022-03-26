@@ -15,3 +15,6 @@ Access the newly created app, and copy the `Client ID` and `Client Secret`.
 3. The redirect URL `<endpoint>/AniSync/authCallback` (e.g. `https://myjellyfinserver.com/AniSync/authCallback`, `http://192.168.1.1:8096/AniSync/authCallback`). Your endpoint can be found by following the instructions while setting up your [API endpoint](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Installation-&-Config#api-endpoint).
 ### Retrieving the client ID and secret
 An ID and secret should have been generated for you. Copy both values.
+
+## Kitsu
+Simple enter your username and password on the config page. No other setup is required.
