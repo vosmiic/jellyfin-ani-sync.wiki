@@ -24,6 +24,15 @@ A valid URL will look similar to one of the following:
 
 You can test if the endpoint is valid afterwards by visiting `<endpoint>/AniSync/apiUrlTest` (e.g. `https://myjellyfinserver.com/AniSync/apiUrlTest`) and you should see a confirmation message.
 
+### Anime List Save Location
+Setting this value is **highly** recommended as it uses the publicly available [anime lists](https://github.com/Anime-Lists/anime-lists) to lookup anime. When used in combination with the [anime-offline-database API](https://github.com/BeeeQueue/arm-server) it makes anime detection almost 100% (it will only find incorrect shows if the data stored in the two databases is incorrect).
+
+The plugin will create a small (<10 MB) XML file that contains many references to other anime tracking services.
+
+Hopefully it goes without saying, but please do contribute to all of the repositories listed above. It helps everyone using the services to create better programs and increases accuracy.
+
+Please also read about [which metadata downloaders are best to use with this plugin](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Metadata-Downloader-Compatibility), as this directly ties with this feature.
+
 ### Client ID and Client Secret
 This is the client ID and secret that is given to you after creating your provider/service app. More information about how to create a provider/service apps can be found [here](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Providers-Setup).
 Users will authenticate off of the app that belongs to the client ID and secret. These values should be kept safe and away from users.
