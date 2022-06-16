@@ -25,7 +25,7 @@ A valid URL will look similar to one of the following:
 You can test if the endpoint is valid afterwards by visiting `<endpoint>/AniSync/apiUrlTest` (e.g. `https://myjellyfinserver.com/AniSync/apiUrlTest`) and you should see a confirmation message.
 
 ### Anime List Save Location
-Setting this value is **highly** recommended as it uses the publicly available [anime lists](https://github.com/Anime-Lists/anime-lists) to lookup anime. When used in combination with the [anime-offline-database API](https://github.com/BeeeQueue/arm-server) it makes anime detection almost 100% (it will only find incorrect shows if the data stored in the two databases is incorrect).
+~~Setting this value is **highly** recommended~~ (you no longer need to set this, a default folder is now used located in the server cache) as it uses the publicly available [anime lists](https://github.com/Anime-Lists/anime-lists) to lookup anime. When used in combination with the [anime-offline-database API](https://github.com/BeeeQueue/arm-server) it makes anime detection almost 100% (it will only find incorrect shows if the data stored in the two databases is incorrect).
 
 The plugin will create a small (<10 MB) XML file that contains many references to other anime tracking services.
 
