@@ -3,6 +3,9 @@ Welcome to the jellyfin-ani-sync wiki!
 Please navigate to different parts of the wiki by using the menu on the right-hand side of this message.
 
 ## New Features
+### Manual Sync
+You can now manually sync your progress from/to Jellyfin/your provider watch list.
+This feature is still in early development, so caution is advised.
 ### OVA/special support
 While OVA's are supported, they have limited support and are only ever found by the plugin under certain circumstances. The show must:
 1. Contain the OVA in the series parents "Related Anime" list, either as a "Side Story", "Alternative Setting" or "Alternative Version".
