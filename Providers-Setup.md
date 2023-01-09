@@ -18,3 +18,7 @@ An ID and secret should have been generated for you. Copy both values.
 
 ## Kitsu
 Simple enter your username and password on the config page. No other setup is required.
+
+## Annict
+1. Navigate to the [application settings](https://en.annict.com/settings/apps) menu (Profile > "Edit Profile" > "Applications") and generate a new token. Note it down.
+2. Enter this token into the "Personal Access Token" field in the plugin settings.
