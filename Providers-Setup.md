@@ -17,8 +17,16 @@ Access the newly created app, and copy the `Client ID` and `Client Secret`.
 An ID and secret should have been generated for you. Copy both values.
 
 ## Kitsu
-Simple enter your username and password on the config page. No other setup is required.
+Simply enter your username and password on the config page. No other setup is required.
 
 ## Annict
 1. Navigate to the [application settings](https://en.annict.com/settings/apps) menu (Profile > "Edit Profile" > "Applications") and generate a new token. Note it down.
 2. Enter this token into the "Personal Access Token" field in the plugin settings.
+
+## Shikimori
+1. Navigate to the [OAuth applications page](https://shikimori.one/oauth/applications) and click "Create" in the top left.
+2. Fill in all of the details, including the redirect URL `<endpoint>/AniSync/authCallback` (e.g. `https://myjellyfinserver.com/AniSync/authCallback`, `http://192.168.1.1:8096/AniSync/authCallback`). Your endpoint can be found by following the instructions while setting up your [API endpoint](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Installation-&-Config#api-endpoint).
+3. Tick the `user_rates` scope, this lets the plugin update your list.
+4. Note down the name you have entered for your app. This is required to setup the app in the plugin.
+### Retrieving the client ID and secret
+The next page will display the client ID and secret. Also note down the name of the app you created.
