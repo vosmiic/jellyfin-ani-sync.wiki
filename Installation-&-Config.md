@@ -39,6 +39,9 @@ Users will authenticate off of the app that belongs to the client ID and secret.
 
 **!! Do note that AniSync stores the client ID and secret in plain text values on the server. Please make sure nothing apart from the Jellyfin server can access these details !!**
 
+### App Name (Shikimori only)
+Shikimori requires that each API call has a custom user agent header containing the API app name. Please enter the name off your app created in Shikimori exactly as it is presented on the website, otherwise your app may be disabled.
+
 ### User
 Each user has separate configuration for the plugin.
 
