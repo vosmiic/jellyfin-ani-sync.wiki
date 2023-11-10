@@ -24,6 +24,7 @@ Simply enter your username and password on the config page. No other setup is re
 2. Enter this token into the "Personal Access Token" field in the plugin settings.
 
 ## Shikimori
+### Create app
 1. Navigate to the [OAuth applications page](https://shikimori.one/oauth/applications) and click "Create" in the top left.
 2. Fill in all of the details, including the redirect URL `<endpoint>/AniSync/authCallback` (e.g. `https://myjellyfinserver.com/AniSync/authCallback`, `http://192.168.1.1:8096/AniSync/authCallback`). Your endpoint can be found by following the instructions while setting up your [API endpoint](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Installation-&-Config#api-endpoint).
 3. Tick the `user_rates` scope, this lets the plugin update your list.
