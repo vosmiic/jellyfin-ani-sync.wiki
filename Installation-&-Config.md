@@ -75,3 +75,9 @@ If this value is un-ticked, the plugin will ignore the anime as you have already
 You can check libraries that the plugin will monitor and will only activate if you watch a movie/TV show from one of the ticket libraries. Useful if you have anime-only libraries.
 
 **We highly recommend either this setting or the `Only change shows in Plan To Watch` is utilized (the best case scenario would be to use both).** If neither are used, you will get erroneous data being added to your anime list. The only scenario that neither setting is used is if you only have anime in your Jellyfin libraries, and don't mind if the plugin rarely updates an incorrect anime on your list.
+
+## Provider specific options
+### Shikimori
+1. **Shikimori App Name** - The name of the app you created and are authenticating with. The Shikimori API requires this to be sent as a header. It can cause your app to be blocked from using the API if the app name is not included in all calls.
+### Simkl
+1. **Update all episodes to current point** - Simkl supports marking individual episodes as completed. Setting this option to true will set all previous episodes as completed as well as the currently watched episode. For example, if you watched episode 10 of a show and you did not tick this option episode 10 will be marked as watched while 1-9 will not be set. With this option marked episodes 1-10 will be marked as watched.
