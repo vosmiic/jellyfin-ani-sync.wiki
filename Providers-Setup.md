@@ -31,3 +31,10 @@ Simply enter your username and password on the config page. No other setup is re
 4. Note down the name you have entered for your app. This is required to setup the app in the plugin.
 ### Retrieving the client ID and secret
 The next page will display the client ID and secret. Also note down the name of the app you created.
+
+## Simkl
+### Create App
+1. Navigate to the [Create an app page](https://simkl.com/settings/developer/new/).
+2. Fill in all of the details, including the redirect URL `<endpoint>/AniSync/authCallback` (e.g. `https://myjellyfinserver.com/AniSync/authCallback`, `http://192.168.1.1:8096/AniSync/authCallback`). Your endpoint can be found by following the instructions while setting up your [API endpoint](https://github.com/vosmiic/jellyfin-ani-sync/wiki/Installation-&-Config#api-endpoint).
+### Retrieving the client ID and secret
+The next page will display the client ID and secret. Enter these details into the plugin settings page.
