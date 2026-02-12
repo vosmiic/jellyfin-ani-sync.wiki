@@ -61,6 +61,17 @@ After the user has authenticated, you can test the authentication to make sure e
 
 ## User general configuration
 
+### Enable User Authentication Pages?
+Ticking this will enable user authentication pages which allow users to authenticate themselves via an additional menu. Only providers that have been setup (client ID and secret are present) will display to the users (apart from Kitsu since it requires no setup).
+This requires the [plugin pages plugin](https://github.com/IAmParadox27/jellyfin-plugin-pages) installed.
+Steps to get user authentication pages working:
+1. Add the [plugin pages plugin](https://github.com/IAmParadox27/jellyfin-plugin-pages) manifest to your Jellyfin server.
+2. Install the "File Transformation" and "Plugin Pages" plugins.
+3. Tick the "Enable User Authentication Pages?" option in the AniSync plugin settings.
+4. Restart your Jellyfin server.
+
+**Note: Unticking the "Enable User Authentication Pages?" option requires restarting your Jellyfin server.**
+
 ### Only change shows in Plan To Watch?
 Ticking this will mean that AniSync will only update anime that is the users plan to watch list. If AniSync finds an anime that is not in the users plan to watch list, no action will be taken.
 
